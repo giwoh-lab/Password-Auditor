@@ -47,4 +47,4 @@ chmod +x run_linux.sh
 ### ⚠️ Disclaimer
 This tool is for educational purposes only. Do not use it to audit passwords that do not belong to you or without permission.
 
-### Author: Vivisect0r
+### Author: vivixect0r
